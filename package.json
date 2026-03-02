@@ -1,0 +1,25 @@
+{
+  "name": "agent-team-orchestrator",
+  "version": "1.0.0",
+  "description": "多Agent团队协作中枢 - 让多个Agent像团队一样高效协作",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.ts"
+  },
+  "keywords": ["agent", "team", "orchestrator", "workflow", "collaboration"],
+  "author": "景文的Agent Team",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "cli-table3": "^0.6.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}

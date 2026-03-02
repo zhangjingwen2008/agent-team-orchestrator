@@ -1,0 +1,33 @@
+{
+  "name": "dev-team",
+  "description": "开发团队 - 从设计到文档的完整开发流程",
+  "agents": ["picasso", "turing", "hemingway"],
+  "workflow": [
+    {
+      "step": 1,
+      "agent": "picasso",
+      "task": "architecture-design",
+      "description": "设计系统架构和技术方案",
+      "output": "tech-spec",
+      "timeout": 180
+    },
+    {
+      "step": 2,
+      "agent": "turing",
+      "task": "implement",
+      "description": "根据技术规范进行开发实现",
+      "input": "tech-spec",
+      "output": "code-implementation",
+      "timeout": 600
+    },
+    {
+      "step": 3,
+      "agent": "hemingway",
+      "task": "write-docs",
+      "description": "编写技术文档和使用说明",
+      "input": "code-implementation",
+      "output": "documentation",
+      "timeout": 120
+    }
+  ]
+}

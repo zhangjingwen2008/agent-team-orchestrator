@@ -1,0 +1,33 @@
+{
+  "name": "content-team",
+  "description": "内容团队 - 从选题到发布的完整内容创作流程",
+  "agents": ["watson", "hemingway", "elon"],
+  "workflow": [
+    {
+      "step": 1,
+      "agent": "watson",
+      "task": "topic-research",
+      "description": "研究热门话题和关键词",
+      "output": "topic-analysis",
+      "timeout": 120
+    },
+    {
+      "step": 2,
+      "agent": "hemingway",
+      "task": "content-creation",
+      "description": "创作高质量内容",
+      "input": "topic-analysis",
+      "output": "content-draft",
+      "timeout": 300
+    },
+    {
+      "step": 3,
+      "agent": "elon",
+      "task": "distribute",
+      "description": "分发到多个平台",
+      "input": "content-draft",
+      "output": "published-content",
+      "timeout": 60
+    }
+  ]
+}

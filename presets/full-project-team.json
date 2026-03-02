@@ -1,0 +1,51 @@
+{
+  "name": "full-project-team",
+  "description": "完整项目团队 - 从研究到发布的全流程（5人全阵容）",
+  "agents": ["watson", "picasso", "turing", "hemingway", "elon"],
+  "workflow": [
+    {
+      "step": 1,
+      "agent": "watson",
+      "task": "market-research",
+      "description": "市场研究和竞品分析",
+      "output": "research-report",
+      "timeout": 300
+    },
+    {
+      "step": 2,
+      "agent": "picasso",
+      "task": "product-design",
+      "description": "产品设计和架构规划",
+      "input": "research-report",
+      "output": "design-spec",
+      "timeout": 240
+    },
+    {
+      "step": 3,
+      "agent": "turing",
+      "task": "development",
+      "description": "核心功能开发实现",
+      "input": "design-spec",
+      "output": "codebase",
+      "timeout": 600
+    },
+    {
+      "step": 4,
+      "agent": "hemingway",
+      "task": "documentation",
+      "description": "编写完整文档和教程",
+      "input": "codebase",
+      "output": "docs",
+      "timeout": 180
+    },
+    {
+      "step": 5,
+      "agent": "elon",
+      "task": "launch",
+      "description": "打包发布和推广",
+      "input": ["codebase", "docs"],
+      "output": "launched-product",
+      "timeout": 120
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "release-team",
+  "description": "发布团队 - 测试、文档完善到发布的完整流程",
+  "agents": ["turing", "hemingway", "elon"],
+  "workflow": [
+    {
+      "step": 1,
+      "agent": "turing",
+      "task": "final-testing",
+      "description": "进行最终测试和质量检查",
+      "output": "test-report",
+      "timeout": 180
+    },
+    {
+      "step": 2,
+      "agent": "hemingway",
+      "task": "finalize-docs",
+      "description": "完善最终文档和发布说明",
+      "input": "test-report",
+      "output": "final-docs",
+      "timeout": 120
+    },
+    {
+      "step": 3,
+      "agent": "elon",
+      "task": "publish",
+      "description": "打包并发布到各大平台",
+      "input": ["test-report", "final-docs"],
+      "output": "published-asset",
+      "timeout": 60
+    }
+  ]
+}
